@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="كلية الاقتصاد - جامعة النخبة الليبية">
+    <title>كلية الاقتصاد | جامعة النخبة الليبية</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/nlu-logo.png">
+</head>
+<body>
+    
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/nlu-logo.png" alt="University Logo">
+                <div class="logo-text">
+                    <span class="logo-ar">جامعة النخبة الليبية</span>
+                    <span class="logo-en">Alnukhba Libiya University</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><span class="link-text">الرئيسية</span></a></li>
+                <li><a href="#about" class="nav-link"><span class="link-text">عن الكلية</span></a></li>
+                <li><a href="#programs" class="nav-link"><span class="link-text">البرامج</span></a></li>
+                <li><a href="#admission" class="nav-link"><span class="link-text">القبول</span></a></li>
+                <li><a href="#careers" class="nav-link"><span class="link-text">الوظائف</span></a></li>
+                <li><a href="#apply" class="nav-link"><span class="link-text">التقديم</span></a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-text">EN</span>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero faculty-hero" id="home">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="faculty-icon-large">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-title-ar">كلية الاقتصاد</span>
+                    <span class="hero-title-en">Faculty of Economics</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    <span class="subtitle-ar">نعد الاقتصاديين والمحللين الماليين لقيادة التنمية الاقتصادية</span>
+                    <span class="subtitle-en">Preparing Economists and Financial Analysts to Lead Economic Development</span>
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#apply" class="btn btn-primary">
+                        <span class="btn-ar">قدم الآن</span>
+                        <span class="btn-en">Apply Now</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <span class="btn-ar">اكتشف المزيد</span>
+                        <span class="btn-en">Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">عن الكلية</span>
+                    <span class="tag-en">About Faculty</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">الريادة في علوم الاقتصاد</span>
+                    <span class="title-en">Leadership in Economics</span>
+                </h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-wrapper">
+                        <img src="assets/image3.jpg" alt="Economics Faculty">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-aos="fade-left">
+                    <div class="about-description">
+                        <p class="desc-ar">
+                            تقدم كلية الاقتصاد برامج أكاديمية متميزة تجمع بين النظرية الاقتصادية والتطبيق العملي، حيث نركز 
+                            على إعداد اقتصاديين ومحللين ماليين قادرين على فهم وتحليل الأسواق المالية والاقتصاد الكلي والجزئي. 
+                            نوفر بيئة تعليمية تفاعلية مع هيئة تدريس متميزة وشراكات مع المؤسسات المالية والمصرفية المحلية 
+                            والدولية لضمان حصول طلابنا على أفضل فرص التدريب والتوظيف.
+                        </p>
+                        <p class="desc-en">
+                            The Faculty of Economics offers distinguished academic programs combining economic theory 
+                            with practical application, focusing on preparing economists and financial analysts capable 
+                            of understanding and analyzing financial markets, macroeconomics and microeconomics. We provide 
+                            an interactive learning environment with distinguished faculty and partnerships with local and 
+                            international financial and banking institutions.
+                        </p>
+                    </div>
+                    
+                    <div class="faculty-stats">
+                        <div class="stat-box" data-aos="fade-up" data-aos-delay="100">
+                            <div class="stat-num">1000+</div>
+                            <div class="stat-label">
+                                <span class="stat-ar">طالب نشط</span>
+                                <span class="stat-en">Active Students</span>
+                            </div>
+                        </div>
+                        <div class="stat-box" data-aos="fade-up" data-aos-delay="200">
+                            <div class="stat-num">40+</div>
+                            <div class="stat-label">
+                                <span class="stat-ar">عضو هيئة تدريس</span>
+                                <span class="stat-en">Faculty Members</span>
+                            </div>
+                        </div>
+                        <div class="stat-box" data-aos="fade-up" data-aos-delay="300">
+                            <div class="stat-num">96%</div>
+                            <div class="stat-label">
+                                <span class="stat-ar">معدل التوظيف</span>
+                                <span class="stat-en">Employment Rate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">التخصصات</span>
+                    <span class="tag-en">Specializations</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">البرامج الأكاديمية</span>
+                    <span class="title-en">Academic Programs</span>
+                </h2>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="program-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="program-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">الاقتصاد</span>
+                        <span class="pt-en">Economics</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">دراسة النظريات الاقتصادية والأسواق المالية والتنمية الاقتصادية</span>
+                        <span class="pd-en">Study of economic theories, financial markets and economic development</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">تدريب في المؤسسات</span><span class="pf-en">Institutional Training</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="program-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">المحاسبة</span>
+                        <span class="pt-en">Accounting</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">إعداد المحاسبين المحترفين والمراجعين الماليين</span>
+                        <span class="pd-en">Preparing professional accountants and financial auditors</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">شهادات مهنية</span><span class="pf-en">Professional Certifications</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="program-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">التسويق</span>
+                        <span class="pt-en">Marketing</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">استراتيجيات التسويق الحديثة والتسويق الرقمي</span>
+                        <span class="pd-en">Modern marketing strategies and digital marketing</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">ورش تطبيقية</span><span class="pf-en">Practical Workshops</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="program-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">المالية والمصرفية</span>
+                        <span class="pt-en">Finance & Banking</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">إدارة الأموال والاستثمارات والعمليات المصرفية</span>
+                        <span class="pd-en">Managing funds, investments and banking operations</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">تحليل مالي متقدم</span><span class="pf-en">Advanced Financial Analysis</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="program-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">إدارة الأعمال</span>
+                        <span class="pt-en">Business Administration</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">إدارة المشاريع والمنظمات بكفاءة واحترافية عالية</span>
+                        <span class="pd-en">Managing projects and organizations efficiently and professionally</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">تدريب عملي</span><span class="pf-en">Practical Training</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="program-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">الاقتصاد الدولي</span>
+                        <span class="pt-en">International Economics</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">التجارة الدولية والعلاقات الاقتصادية بين الدول</span>
+                        <span class="pd-en">International trade and economic relations between countries</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">فرص دولية</span><span class="pf-en">International Opportunities</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="admission" id="admission">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">شروط القبول</span>
+                    <span class="tag-en">Admission Requirements</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">كيف تنضم إلينا</span>
+                    <span class="title-en">How to Join Us</span>
+                </h2>
+            </div>
+            
+            <div class="admission-content">
+                <div class="requirements-list" data-aos="fade-up">
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">الشهادة الثانوية</span>
+                                <span class="rc-en">High School Certificate</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">شهادة الثانوية العامة (علمي أو أدبي) بمعدل لا يقل عن 70%</span>
+                                <span class="rp-en">High school diploma with minimum 70% average</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">المواد الأساسية</span>
+                                <span class="rc-en">Core Subjects</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">درجة جيدة في الرياضيات واللغة الإنجليزية</span>
+                                <span class="rp-en">Good grades in Mathematics and English</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">المستندات المطلوبة</span>
+                                <span class="rc-en">Required Documents</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">صورة الشهادة، صورة شخصية، نسخة من الهوية الوطنية</span>
+                                <span class="rp-en">Certificate copy, photo, national ID copy</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">المقابلة الشخصية</span>
+                                <span class="rc-en">Personal Interview</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">اجتياز المقابلة الشخصية واختبار القدرات</span>
+                                <span class="rp-en">Pass personal interview and aptitude test</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="careers" id="careers">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">الفرص الوظيفية</span>
+                    <span class="tag-en">Career Opportunities</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">مستقبلك المهني</span>
+                    <span class="title-en">Your Professional Future</span>
+                </h2>
+            </div>
+            
+            <div class="careers-grid">
+                <div class="career-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">محلل اقتصادي</span>
+                        <span class="cc-en">Economic Analyst</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تحليل البيانات الاقتصادية وتقديم التوقعات</span>
+                        <span class="cp-en">Analyze economic data and provide forecasts</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">محلل مالي</span>
+                        <span class="cc-en">Financial Analyst</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تحليل البيانات المالية واتخاذ القرارات الاستثمارية</span>
+                        <span class="cp-en">Analyzing financial data and making investment decisions</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مستشار مالي</span>
+                        <span class="cc-en">Financial Consultant</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تقديم الاستشارات المالية للأفراد والشركات</span>
+                        <span class="cp-en">Provide financial advice to individuals and companies</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مستشار أعمال</span>
+                        <span class="cc-en">Business Consultant</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تقديم الاستشارات لتحسين أداء الشركات</span>
+                        <span class="cp-en">Providing consultancy to improve company performance</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مدير مالي</span>
+                        <span class="cc-en">Financial Manager</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">إدارة الشؤون المالية للمؤسسات والشركات</span>
+                        <span class="cp-en">Managing financial affairs of institutions and companies</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">خبير تجارة دولية</span>
+                        <span class="cc-en">International Trade Expert</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">العمل في التجارة الدولية والعلاقات الاقتصادية</span>
+                        <span class="cp-en">Work in international trade and economic relations</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="apply">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">قدم الآن</span>
+                    <span class="tag-en">Apply Now</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">ابدأ رحلتك معنا</span>
+                    <span class="title-en">Start Your Journey With Us</span>
+                </h2>
+            </div>
+            
+            <div class="apply-content">
+                <div class="apply-form" data-aos="fade-up">
+                    <form id="applyForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullname">
+                                    <span class="label-ar">الاسم الكامل</span>
+                                    <span class="label-en">Full Name</span>
+                                </label>
+                                <input type="text" id="fullname" name="fullname" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">
+                                    <span class="label-ar">البريد الإلكتروني</span>
+                                    <span class="label-en">Email</span>
+                                </label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">
+                                    <span class="label-ar">رقم الهاتف</span>
+                                    <span class="label-en">Phone Number</span>
+                                </label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="program">
+                                    <span class="label-ar">البرنامج المطلوب</span>
+                                    <span class="label-en">Desired Program</span>
+                                </label>
+                                <select id="program" name="program" required>
+                                    <option value="">اختر البرنامج</option>
+                                    <option value="economics">الاقتصاد</option>
+                                    <option value="accounting">المحاسبة</option>
+                                    <option value="marketing">التسويق</option>
+                                    <option value="finance">المالية والمصرفية</option>
+                                    <option value="business">إدارة الأعمال</option>
+                                    <option value="international">الاقتصاد الدولي</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gpa">
+                                <span class="label-ar">المعدل في الثانوية</span>
+                                <span class="label-en">High School GPA</span>
+                            </label>
+                            <input type="text" id="gpa" name="gpa" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">
+                                <span class="label-ar">رسالة إضافية (اختياري)</span>
+                                <span class="label-en">Additional Message (Optional)</span>
+                            </label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-ar">إرسال الطلب</span>
+                            <span class="btn-en">Submit Application</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <p>
+                            <span class="fs-ar">تم إرسال طلبك بنجاح! سنتواصل معك قريباً.</span>
+                            <span class="fs-en">Your application has been sent successfully!</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-logo">
+                        <img src="assets/nlu-logo.png" alt="University Logo">
+                        <h3>
+                            <span class="fl-ar">جامعة النخبة الليبية</span>
+                            <span class="fl-en">Alnukhba Libiya University</span>
+                        </h3>
+                    </div>
+                    <p class="footer-desc">
+                        <span class="fd-ar">نبني مستقبل ليبيا من خلال التعليم المتميز</span>
+                        <span class="fd-en">Building Libya's future through excellence</span>
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4>
+                        <span class="fh-ar">روابط سريعة</span>
+                        <span class="fh-en">Quick Links</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><span class="flink-ar">الصفحة الرئيسية</span><span class="flink-en">Home</span></a></li>
+                        <li><a href="#about"><span class="flink-ar">عن الكلية</span><span class="flink-en">About</span></a></li>
+                        <li><a href="#programs"><span class="flink-ar">البرامج</span><span class="flink-en">Programs</span></a></li>
+                        <li><a href="#apply"><span class="flink-ar">التقديم</span><span class="flink-en">Apply</span></a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>
+                        <span class="fh-ar">كليات أخرى</span>
+                        <span class="fh-en">Other Faculties</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="faculty-it.html"><span class="flink-ar">تقنية المعلومات</span><span class="flink-en">IT</span></a></li>
+                        <li><a href="faculty-law.html"><span class="flink-ar">القانون</span><span class="flink-en">Law</span></a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>
+                        <span class="fh-ar">تواصل معنا</span>
+                        <span class="fh-en">Contact Us</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> <span dir="ltr">+218 21 123 4567</span></li>
+                        <li><i class="fas fa-envelope"></i> <span dir="ltr">economics@alnukhba.edu.ly</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> 
+                            <span class="flink-ar">طرابلس، ليبيا</span>
+                            <span class="flink-en">Tripoli, Libya</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>
+                    <span class="fb-ar">© 2025 جامعة النخبة الليبية. جميع الحقوق محفوظة</span>
+                    <span class="fb-en">© 2025 Alnukhba Libiya University. All Rights Reserved</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="قيادات جامعة النخبة الليبية - University Leadership">
+    <title>قيادات الجامعة | University Leadership - Alnukhba Libiya University</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/nlu-logo.png">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/nlu-logo.png" alt="University Logo">
+                <div class="logo-text">
+                    <span class="logo-ar">جامعة النخبة الليبية</span>
+                    <span class="logo-en">Alnukhba Libiya University</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">
+                    <span class="nav-ar">الرئيسية</span>
+                    <span class="nav-en">Home</span>
+                </a></li>
+                <li><a href="index.html#about" class="nav-link">
+                    <span class="nav-ar">عن الجامعة</span>
+                    <span class="nav-en">About</span>
+                </a></li>
+                <li><a href="index.html#programs" class="nav-link">
+                    <span class="nav-ar">الكليات</span>
+                    <span class="nav-en">Faculties</span>
+                </a></li>
+                <li><a href="index.html#news" class="nav-link">
+                    <span class="nav-ar">الأخبار</span>
+                    <span class="nav-en">News</span>
+                </a></li>
+                <li><a href="#leadership" class="nav-link active">
+                    <span class="nav-ar">القيادات</span>
+                    <span class="nav-en">Leadership</span>
+                </a></li>
+                <li><a href="index.html#contact" class="nav-link">
+                    <span class="nav-ar">اتصل بنا</span>
+                    <span class="nav-en">Contact</span>
+                </a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-ar">EN</span>
+                    <span class="lang-en">AR</span>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Leadership Hero -->
+    <section class="faculty-hero leadership-hero">
+        <div class="container">
+            <div class="faculty-hero-content" data-aos="fade-up">
+                <div class="faculty-icon-large">
+                    <i class="fas fa-users-cog"></i>
+                </div>
+                <h1 class="faculty-title">
+                    <span class="title-ar">قيادات جامعة النخبة الليبية</span>
+                    <span class="title-en">Alnukhba University Leadership</span>
+                </h1>
+                <p class="faculty-description">
+                    <span class="desc-ar">تعرف على القيادات الأكاديمية والإدارية التي تقود مسيرة التميز والابتكار في جامعتنا</span>
+                    <span class="desc-en">Meet the academic and administrative leaders guiding our university's journey of excellence and innovation</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Leadership -->
+    <section class="leadership leadership-full" style="background: var(--bg-primary); padding-top: 80px;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">القيادة التنفيذية</span>
+                    <span class="tag-en">Executive Leadership</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">الإدارة العليا للجامعة</span>
+                    <span class="title-en">University Senior Administration</span>
+                </h2>
+            </div>
+
+            <div class="leadership-grid">
+                <!-- Leader 1 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image1.jpg" alt="University President" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. أحمد محمد الفيتوري</span>
+                            <span class="leader-en">Dr. Ahmed Mohamed Alfitori</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">رئيس الجامعة</span>
+                            <span class="leader-en">University President</span>
+                        </p>
+                        <button class="bio-btn" data-leader="1">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Leader 2 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image2.jpg" alt="Vice President" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. فاطمة سالم المبروك</span>
+                            <span class="leader-en">Dr. Fatima Salem Almabrouk</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">نائب رئيس الجامعة للشؤون الأكاديمية</span>
+                            <span class="leader-en">Vice President for Academic Affairs</span>
+                        </p>
+                        <button class="bio-btn" data-leader="2">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Leader 3 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image3.jpg" alt="Dean of Research" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. خالد عبدالله الزروق</span>
+                            <span class="leader-en">Dr. Khalid Abdullah Alzaroug</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">عميد البحث العلمي</span>
+                            <span class="leader-en">Dean of Scientific Research</span>
+                        </p>
+                        <button class="bio-btn" data-leader="3">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Leader 4 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image4.jpg" alt="Director of Administration" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. مريم يوسف الشريف</span>
+                            <span class="leader-en">Dr. Mariam Youssef Alsharif</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">مدير الشؤون الإدارية</span>
+                            <span class="leader-en">Director of Administrative Affairs</span>
+                        </p>
+                        <button class="bio-btn" data-leader="4">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deans & Department Heads -->
+    <section class="leadership leadership-full" style="background: var(--bg-secondary); padding: 80px 0;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">عمداء الكليات</span>
+                    <span class="tag-en">Deans of Faculties</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">قيادات الكليات الأكاديمية</span>
+                    <span class="title-en">Academic Faculty Leadership</span>
+                </h2>
+            </div>
+
+            <div class="leadership-grid">
+                <!-- Dean 1 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image5.jpg" alt="Dean of IT" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. سامي عبدالرحمن القاضي</span>
+                            <span class="leader-en">Dr. Sami Abdelrahman Algadi</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">عميد كلية تقنية المعلومات</span>
+                            <span class="leader-en">Dean of Information Technology</span>
+                        </p>
+                        <button class="bio-btn" data-leader="5">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dean 2 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image6.jpg" alt="Dean of Economics" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. ليلى أحمد الصيد</span>
+                            <span class="leader-en">Dr. Laila Ahmed Alsaid</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">عميدة كلية الاقتصاد</span>
+                            <span class="leader-en">Dean of Economics</span>
+                        </p>
+                        <button class="bio-btn" data-leader="6">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dean 3 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image1.jpg" alt="Dean of Law" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">د. عمر حسن الترهوني</span>
+                            <span class="leader-en">Dr. Omar Hassan Altarhouni</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">عميد كلية القانون</span>
+                            <span class="leader-en">Dean of Law</span>
+                        </p>
+                        <button class="bio-btn" data-leader="7">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Administrative Staff -->
+    <section class="leadership leadership-full" style="background: var(--bg-primary); padding: 80px 0;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">الإدارة والخدمات</span>
+                    <span class="tag-en">Administration & Services</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">الكوادر الإدارية</span>
+                    <span class="title-en">Administrative Staff</span>
+                </h2>
+            </div>
+
+            <div class="leadership-grid">
+                <!-- Staff 1 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image2.jpg" alt="Student Affairs Director" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">أ. نادية محمود الشريف</span>
+                            <span class="leader-en">Ms. Nadia Mahmoud Alsharif</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">مدير شؤون الطلاب</span>
+                            <span class="leader-en">Director of Student Affairs</span>
+                        </p>
+                        <button class="bio-btn" data-leader="8">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Staff 2 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image3.jpg" alt="HR Director" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">أ. طارق علي الكيلاني</span>
+                            <span class="leader-en">Mr. Tarek Ali Alkilani</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">مدير الموارد البشرية</span>
+                            <span class="leader-en">Director of Human Resources</span>
+                        </p>
+                        <button class="bio-btn" data-leader="9">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Staff 3 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image4.jpg" alt="Finance Director" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">أ. هدى خليفة الزوي</span>
+                            <span class="leader-en">Ms. Huda Khalifa Alzawi</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">مدير الشؤون المالية</span>
+                            <span class="leader-en">Director of Financial Affairs</span>
+                        </p>
+                        <button class="bio-btn" data-leader="10">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Staff 4 -->
+                <div class="leader-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="leader-image-wrapper">
+                        <img src="assets/image5.jpg" alt="IT Director" class="leader-image">
+                        <div class="leader-overlay">
+                            <div class="leader-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leader-content">
+                        <h3 class="leader-name">
+                            <span class="leader-ar">أ. محمد سعيد الهوني</span>
+                            <span class="leader-en">Mr. Mohamed Said Alhuni</span>
+                        </h3>
+                        <p class="leader-position">
+                            <span class="leader-ar">مدير تقنية المعلومات</span>
+                            <span class="leader-en">IT Director</span>
+                        </p>
+                        <button class="bio-btn" data-leader="11">
+                            <span class="bio-ar">عرض السيرة الذاتية</span>
+                            <span class="bio-en">View Biography</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/nlu-logo.png" alt="University Logo">
+                        <div class="logo-text">
+                            <span class="logo-ar">جامعة النخبة الليبية</span>
+                            <span class="logo-en">Alnukhba Libiya University</span>
+                        </div>
+                    </div>
+                    <p class="footer-text">
+                        <span class="text-ar">نسعى لتقديم تعليم عالي الجودة يواكب أحدث التطورات العالمية</span>
+                        <span class="text-en">We strive to provide high-quality education that keeps pace with the latest global developments</span>
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">
+                        <span class="title-ar">روابط سريعة</span>
+                        <span class="title-en">Quick Links</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><span class="link-ar">الرئيسية</span><span class="link-en">Home</span></a></li>
+                        <li><a href="index.html#about"><span class="link-ar">عن الجامعة</span><span class="link-en">About</span></a></li>
+                        <li><a href="index.html#programs"><span class="link-ar">الكليات</span><span class="link-en">Faculties</span></a></li>
+                        <li><a href="index.html#news"><span class="link-ar">الأخبار</span><span class="link-en">News</span></a></li>
+                        <li><a href="leadership.html"><span class="link-ar">القيادات</span><span class="link-en">Leadership</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">
+                        <span class="title-ar">الكليات</span>
+                        <span class="title-en">Faculties</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="faculty-it.html"><span class="link-ar">تقنية المعلومات</span><span class="link-en">IT</span></a></li>
+                        <li><a href="faculty-economics.html"><span class="link-ar">الاقتصاد</span><span class="link-en">Economics</span></a></li>
+                        <li><a href="faculty-law.html"><span class="link-ar">القانون</span><span class="link-en">Law</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">
+                        <span class="title-ar">اتصل بنا</span>
+                        <span class="title-en">Contact Us</span>
+                    </h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="contact-ar">طرابلس، ليبيا</span>
+                            <span class="contact-en">Tripoli, Libya</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+218 21 123 4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@alnukhba.edu.ly</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    <span class="copy-ar">© 2025 جامعة النخبة الليبية. جميع الحقوق محفوظة.</span>
+                    <span class="copy-en">© 2025 Alnukhba Libiya University. All rights reserved.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Biography Modal -->
+    <div class="bio-modal" id="bioModal">
+        <div class="bio-modal-content">
+            <button class="bio-close" id="bioClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="bio-modal-header">
+                <h2 class="bio-modal-title" id="bioName"></h2>
+                <p class="bio-modal-position" id="bioPosition"></p>
+            </div>
+            <div class="bio-modal-body" id="bioBio"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

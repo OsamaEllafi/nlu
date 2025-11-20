@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="كلية تقنية المعلومات - جامعة النخبة الليبية">
+    <title>كلية تقنية المعلومات | جامعة النخبة الليبية</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/nlu-logo.png">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/nlu-logo.png" alt="University Logo">
+                <div class="logo-text">
+                    <span class="logo-ar">جامعة النخبة الليبية</span>
+                    <span class="logo-en">Alnukhba Libiya University</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><span class="link-text" data-ar="الرئيسية" data-en="Home">الرئيسية</span></a></li>
+                <li><a href="#about" class="nav-link"><span class="link-text" data-ar="عن الكلية" data-en="About">عن الكلية</span></a></li>
+                <li><a href="#programs" class="nav-link"><span class="link-text" data-ar="البرامج" data-en="Programs">البرامج</span></a></li>
+                <li><a href="#admission" class="nav-link"><span class="link-text" data-ar="القبول" data-en="Admission">القبول</span></a></li>
+                <li><a href="#careers" class="nav-link"><span class="link-text" data-ar="الوظائف" data-en="Careers">الوظائف</span></a></li>
+                <li><a href="#apply" class="nav-link"><span class="link-text" data-ar="التقديم" data-en="Apply">التقديم</span></a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-text">EN</span>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero faculty-hero" id="home">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="faculty-icon-large">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-title-ar">كلية تقنية المعلومات</span>
+                    <span class="hero-title-en">Faculty of Information Technology</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    <span class="subtitle-ar">نشكل مستقبل التكنولوجيا من خلال الابتكار والتميز الأكاديمي</span>
+                    <span class="subtitle-en">Shaping the Future of Technology Through Innovation and Academic Excellence</span>
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#apply" class="btn btn-primary">
+                        <span class="btn-ar">قدم الآن</span>
+                        <span class="btn-en">Apply Now</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <span class="btn-ar">اكتشف المزيد</span>
+                        <span class="btn-en">Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Faculty Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">عن الكلية</span>
+                    <span class="tag-en">About Faculty</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">رواد التحول الرقمي</span>
+                    <span class="title-en">Pioneers of Digital Transformation</span>
+                </h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-wrapper">
+                        <img src="assets/image2.jpg" alt="IT Faculty">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-aos="fade-left">
+                    <div class="about-description">
+                        <p class="desc-ar">
+                            تعد كلية تقنية المعلومات في جامعة النخبة الليبية من الكليات الرائدة في المنطقة، حيث نركز 
+                            على تخريج كوادر متخصصة قادرة على قيادة التحول الرقمي في ليبيا والعالم العربي. نقدم برامج 
+                            أكاديمية متطورة في علوم الحاسوب، هندسة البرمجيات، الأمن السيبراني، وعلوم البيانات، بالإضافة 
+                            إلى التدريب العملي في مختبرات مجهزة بأحدث التقنيات.
+                        </p>
+                        <p class="desc-en">
+                            The Faculty of Information Technology at Alnukhba Libiya University is among the region's 
+                            leading faculties, focusing on graduating specialized professionals capable of leading 
+                            digital transformation in Libya and the Arab world. We offer advanced academic programs in 
+                            Computer Science, Software Engineering, Cybersecurity, and Data Science, along with hands-on 
+                            training in laboratories equipped with the latest technologies.
+                        </p>
+                    </div>
+                    
+                    <div class="faculty-stats">
+                        <div class="stat-box" data-aos="fade-up" data-aos-delay="100">
+                            <div class="stat-num">800+</div>
+                            <div class="stat-label">
+                                <span class="stat-ar">طالب نشط</span>
+                                <span class="stat-en">Active Students</span>
+                            </div>
+                        </div>
+                        <div class="stat-box" data-aos="fade-up" data-aos-delay="200">
+                            <div class="stat-num">35+</div>
+                            <div class="stat-label">
+                                <span class="stat-ar">عضو هيئة تدريس</span>
+                                <span class="stat-en">Faculty Members</span>
+                            </div>
+                        </div>
+                        <div class="stat-box" data-aos="fade-up" data-aos-delay="300">
+                            <div class="stat-num">15+</div>
+                            <div class="stat-label">
+                                <span class="stat-ar">مختبر متخصص</span>
+                                <span class="stat-en">Specialized Labs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">التخصصات</span>
+                    <span class="tag-en">Specializations</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">البرامج الأكاديمية</span>
+                    <span class="title-en">Academic Programs</span>
+                </h2>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="program-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="program-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">علوم الحاسوب</span>
+                        <span class="pt-en">Computer Science</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">برنامج شامل يغطي البرمجة، الخوارزميات، قواعد البيانات، والذكاء الاصطناعي</span>
+                        <span class="pd-en">Comprehensive program covering programming, algorithms, databases, and AI</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">تدريب عملي متكامل</span><span class="pf-en">Comprehensive Practical Training</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="program-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">هندسة البرمجيات</span>
+                        <span class="pt-en">Software Engineering</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">تطوير التطبيقات والأنظمة المعقدة باستخدام أحدث المنهجيات والتقنيات</span>
+                        <span class="pd-en">Developing complex applications and systems using latest methodologies</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">مشاريع حقيقية</span><span class="pf-en">Real-World Projects</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="program-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">الأمن السيبراني</span>
+                        <span class="pt-en">Cybersecurity</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">حماية الأنظمة والشبكات من التهديدات الإلكترونية والاختراقات</span>
+                        <span class="pd-en">Protecting systems and networks from cyber threats and breaches</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">شهادات دولية</span><span class="pf-en">International Certifications</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="program-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">علوم البيانات</span>
+                        <span class="pt-en">Data Science</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">تحليل البيانات الضخمة والتعلم الآلي لاستخلاص رؤى قيمة</span>
+                        <span class="pd-en">Big data analysis and machine learning for valuable insights</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">مشاريع بحثية</span><span class="pf-en">Research Projects</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="program-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">الشبكات والاتصالات</span>
+                        <span class="pt-en">Networks & Communications</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">تصميم وإدارة البنية التحتية للشبكات والاتصالات الحديثة</span>
+                        <span class="pd-en">Design and management of modern network infrastructure</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">تدريب ميداني</span><span class="pf-en">Field Training</span></li>
+                    </ul>
+                </div>
+                
+                <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="program-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="program-title">
+                        <span class="pt-ar">تطوير التطبيقات</span>
+                        <span class="pt-en">App Development</span>
+                    </h3>
+                    <p class="program-desc">
+                        <span class="pd-ar">تطوير تطبيقات الهواتف الذكية والويب التفاعلية</span>
+                        <span class="pd-en">Developing mobile and interactive web applications</span>
+                    </p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">4 سنوات - بكالوريوس</span><span class="pf-en">4 Years - Bachelor's</span></li>
+                        <li><i class="fas fa-check"></i> <span class="pf-ar">مسابقات تطوير</span><span class="pf-en">Development Competitions</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Requirements -->
+    <section class="admission" id="admission">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">شروط القبول</span>
+                    <span class="tag-en">Admission Requirements</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">كيف تنضم إلينا</span>
+                    <span class="title-en">How to Join Us</span>
+                </h2>
+            </div>
+            
+            <div class="admission-content">
+                <div class="requirements-list" data-aos="fade-up">
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">الشهادة الثانوية</span>
+                                <span class="rc-en">High School Certificate</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">شهادة الثانوية العامة (علمي) بمعدل لا يقل عن 75%</span>
+                                <span class="rp-en">High school diploma (Science track) with minimum 75% average</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">المواد الأساسية</span>
+                                <span class="rc-en">Core Subjects</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">درجة جيدة جداً في الرياضيات والفيزياء</span>
+                                <span class="rp-en">Very good grades in Mathematics and Physics</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">اللغة الإنجليزية</span>
+                                <span class="rc-en">English Language</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">إجادة اللغة الإنجليزية أو اجتياز اختبار تحديد المستوى</span>
+                                <span class="rp-en">English proficiency or pass placement test</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item">
+                        <div class="req-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="req-content">
+                            <h3>
+                                <span class="rc-ar">المستندات المطلوبة</span>
+                                <span class="rc-en">Required Documents</span>
+                            </h3>
+                            <p>
+                                <span class="rp-ar">صورة الشهادة، صورة شخصية، نسخة من الهوية الوطنية</span>
+                                <span class="rp-en">Certificate copy, photo, national ID copy</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Opportunities -->
+    <section class="careers" id="careers">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">الفرص الوظيفية</span>
+                    <span class="tag-en">Career Opportunities</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">مستقبلك المهني</span>
+                    <span class="title-en">Your Professional Future</span>
+                </h2>
+            </div>
+            
+            <div class="careers-grid">
+                <div class="career-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مطور برمجيات</span>
+                        <span class="cc-en">Software Developer</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تطوير التطبيقات والأنظمة في الشركات التقنية العالمية</span>
+                        <span class="cp-en">Develop applications and systems for global tech companies</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">خبير أمن سيبراني</span>
+                        <span class="cc-en">Cybersecurity Expert</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">حماية المؤسسات من التهديدات الإلكترونية</span>
+                        <span class="cp-en">Protect organizations from cyber threats</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">محلل بيانات</span>
+                        <span class="cc-en">Data Analyst</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">استخلاص رؤى قيمة من البيانات الضخمة</span>
+                        <span class="cp-en">Extract valuable insights from big data</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="career-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مهندس شبكات</span>
+                        <span class="cc-en">Network Engineer</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تصميم وإدارة البنية التحتية للشبكات</span>
+                        <span class="cp-en">Design and manage network infrastructure</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="career-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مهندس ذكاء اصطناعي</span>
+                        <span class="cc-en">AI Engineer</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تطوير حلول الذكاء الاصطناعي والتعلم الآلي</span>
+                        <span class="cp-en">Develop AI and machine learning solutions</span>
+                    </p>
+                </div>
+                
+                <div class="career-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="career-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>
+                        <span class="cc-ar">مطور تطبيقات</span>
+                        <span class="cc-en">App Developer</span>
+                    </h3>
+                    <p>
+                        <span class="cp-ar">تطوير تطبيقات الهواتف الذكية والويب</span>
+                        <span class="cp-en">Develop mobile and web applications</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Section -->
+    <section class="contact" id="apply">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">
+                    <span class="tag-ar">قدم الآن</span>
+                    <span class="tag-en">Apply Now</span>
+                </span>
+                <h2 class="section-title">
+                    <span class="title-ar">ابدأ رحلتك معنا</span>
+                    <span class="title-en">Start Your Journey With Us</span>
+                </h2>
+            </div>
+            
+            <div class="apply-content">
+                <div class="apply-form" data-aos="fade-up">
+                    <form id="applyForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullname">
+                                    <span class="label-ar">الاسم الكامل</span>
+                                    <span class="label-en">Full Name</span>
+                                </label>
+                                <input type="text" id="fullname" name="fullname" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">
+                                    <span class="label-ar">البريد الإلكتروني</span>
+                                    <span class="label-en">Email</span>
+                                </label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">
+                                    <span class="label-ar">رقم الهاتف</span>
+                                    <span class="label-en">Phone Number</span>
+                                </label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="program">
+                                    <span class="label-ar">البرنامج المطلوب</span>
+                                    <span class="label-en">Desired Program</span>
+                                </label>
+                                <select id="program" name="program" required>
+                                    <option value="" data-ar="اختر البرنامج" data-en="Select Program">اختر البرنامج</option>
+                                    <option value="cs" data-ar="علوم الحاسوب" data-en="Computer Science">علوم الحاسوب</option>
+                                    <option value="se" data-ar="هندسة البرمجيات" data-en="Software Engineering">هندسة البرمجيات</option>
+                                    <option value="cyber" data-ar="الأمن السيبراني" data-en="Cybersecurity">الأمن السيبراني</option>
+                                    <option value="ds" data-ar="علوم البيانات" data-en="Data Science">علوم البيانات</option>
+                                    <option value="networks" data-ar="الشبكات والاتصالات" data-en="Networks">الشبكات والاتصالات</option>
+                                    <option value="app" data-ar="تطوير التطبيقات" data-en="App Development">تطوير التطبيقات</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gpa">
+                                <span class="label-ar">المعدل في الثانوية</span>
+                                <span class="label-en">High School GPA</span>
+                            </label>
+                            <input type="text" id="gpa" name="gpa" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">
+                                <span class="label-ar">رسالة إضافية (اختياري)</span>
+                                <span class="label-en">Additional Message (Optional)</span>
+                            </label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-ar">إرسال الطلب</span>
+                            <span class="btn-en">Submit Application</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <p>
+                            <span class="fs-ar">تم إرسال طلبك بنجاح! سنتواصل معك قريباً.</span>
+                            <span class="fs-en">Your application has been sent successfully! We'll contact you soon.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-logo">
+                        <img src="assets/nlu-logo.png" alt="University Logo">
+                        <h3>
+                            <span class="fl-ar">جامعة النخبة الليبية</span>
+                            <span class="fl-en">Alnukhba Libiya University</span>
+                        </h3>
+                    </div>
+                    <p class="footer-desc">
+                        <span class="fd-ar">نبني مستقبل ليبيا من خلال التعليم المتميز والبحث العلمي الرائد</span>
+                        <span class="fd-en">Building Libya's future through excellence in education</span>
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4>
+                        <span class="fh-ar">روابط سريعة</span>
+                        <span class="fh-en">Quick Links</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">
+                            <span class="flink-ar">الصفحة الرئيسية</span>
+                            <span class="flink-en">Home</span>
+                        </a></li>
+                        <li><a href="#about">
+                            <span class="flink-ar">عن الكلية</span>
+                            <span class="flink-en">About Faculty</span>
+                        </a></li>
+                        <li><a href="#programs">
+                            <span class="flink-ar">البرامج</span>
+                            <span class="flink-en">Programs</span>
+                        </a></li>
+                        <li><a href="#apply">
+                            <span class="flink-ar">التقديم</span>
+                            <span class="flink-en">Apply</span>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>
+                        <span class="fh-ar">كليات أخرى</span>
+                        <span class="fh-en">Other Faculties</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><a href="faculty-business.html">
+                            <span class="flink-ar">إدارة الأعمال</span>
+                            <span class="flink-en">Business</span>
+                        </a></li>
+                        <li><a href="faculty-engineering.html">
+                            <span class="flink-ar">الهندسة</span>
+                            <span class="flink-en">Engineering</span>
+                        </a></li>
+                        <li><a href="faculty-medical.html">
+                            <span class="flink-ar">العلوم الطبية</span>
+                            <span class="flink-en">Medical</span>
+                        </a></li>
+                        <li><a href="faculty-law.html">
+                            <span class="flink-ar">القانون</span>
+                            <span class="flink-en">Law</span>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>
+                        <span class="fh-ar">تواصل معنا</span>
+                        <span class="fh-en">Contact Us</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> <span dir="ltr">+218 21 123 4567</span></li>
+                        <li><i class="fas fa-envelope"></i> <span dir="ltr">it@alnukhba.edu.ly</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> 
+                            <span class="flink-ar">طرابلس، ليبيا</span>
+                            <span class="flink-en">Tripoli, Libya</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>
+                    <span class="fb-ar">© 2025 جامعة النخبة الليبية. جميع الحقوق محفوظة</span>
+                    <span class="fb-en">© 2025 Alnukhba Libiya University. All Rights Reserved</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
